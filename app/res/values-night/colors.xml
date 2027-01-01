@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2.30 notification card, app dark theme: black canvas,
+     brat green #E8A317 accent, flat surfaces only. -->
+<resources>
+    <color name="notif_card">#0C130E</color>
+    <color name="notif_border">#2A3316</color>
+    <color name="notif_text">#E0E0E0</color>
+    <color name="notif_text_secondary">#94A3B8</color>
+    <color name="notif_accent">#E8A317</color>
+    <color name="notif_chip">#181818</color>
+    <color name="notif_dot">#E8A317</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2.30 notification card, app light theme: white canvas,
+     emerald text accent, flat surfaces only. -->
+<resources>
+    <color name="notif_card">#FFFFFF</color>
+    <color name="notif_border">#C9DDD9</color>
+    <color name="notif_text">#10201D</color>
+    <color name="notif_text_secondary">#5F7370</color>
+    <color name="notif_accent">#0B7A6B</color>
+    <color name="notif_chip">#FFE7DC</color>
+    <color name="notif_dot">#0B7A6B</color>
+</resources>

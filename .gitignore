@@ -1,0 +1,15 @@
+# H-01: signing key and build artifacts never enter git/source zips.
+*.keystore
+*.jks
+*.apk
+*.idsig
+*-source.zip
+toolchain/
+research/
+promo/
+app/build/
+.gradle/
+.kotlin/
+build/
+local.properties
+.env

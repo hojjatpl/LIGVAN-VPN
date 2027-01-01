@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LIGVAN v2.48 Night Pass: emerald route V with a break in the
+     right arm, apricot node at the vertex, one contour ring. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#2A3A36" android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,54 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0"/>
+    <path android:strokeColor="#2BD9B4" android:strokeWidth="9.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000" android:pathData="M30,29 L54,78 L63,60"/>
+    <path android:strokeColor="#2BD9B4" android:strokeWidth="9.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M70,46 L79,29"/>
+    <path android:fillColor="#0B100F"
+        android:pathData="M54,78 m-8.5,0 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/>
+    <path android:fillColor="#FFB59E"
+        android:pathData="M54,78 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+</vector>
